@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eid Mubarak 2026</title>
+    <style>
+        body { background: #0b132b; color: #ffffff; font-family: 'Segoe UI', sans-serif; text-align: center; margin: 0; padding: 20px; }
+        .card { max-width: 400px; margin: 50px auto; background: #1c2541; padding: 30px; border-radius: 20px; border: 2px solid #5bc0be; box-shadow: 0 0 30px rgba(91, 192, 190, 0.2); }
+        h1 { color: #6fffe9; font-size: 2.5rem; margin-bottom: 10px; }
+        .urdu { font-size: 1.5rem; line-height: 1.8; margin: 20px 0; color: #f1d302; }
+        p { font-size: 1.1rem; color: #bdc3c7; }
+        .btn { display: inline-block; margin-top: 30px; padding: 12px 25px; background: #5bc0be; color: #0b132b; text-decoration: none; border-radius: 50px; font-weight: bold; transition: 0.3s; }
+        .btn:hover { background: #6fffe9; transform: scale(1.05); }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>🌙 Eid Mubarak</h1>
+        
+        <div class="urdu">
+            عید کا دن ہے گلے ہم کو لگا کر ملیئے <br>
+            رسمِ دنیا بھی ہے، موقع بھی ہے، دستور بھی ہے
+        </div>
+
+        <p>Wishing you and your family a very happy and blessed Eid-ul-Fitr 2026! ✨</p>
+        
+        <a href="https://wa.me/?text=Eid%20Mubarak!%20Check%20this%20out:%20" class="btn">Share via WhatsApp</a>
+    </div>
+
+</body>
+</html>
